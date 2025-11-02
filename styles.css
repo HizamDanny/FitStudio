@@ -1,0 +1,149 @@
+/* Custom Styles for FitStudio Website */
+
+/* Global Styles */
+body {
+  font-family: 'Arial', sans-serif; /* Clean, readable font */
+  background-color: #f8f9fa; /* Light gray background for a fresh feel */
+  color: #333; /* Dark text for high contrast */
+  line-height: 1.6; /* Better readability */
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: #28a745 !important; /* Green theme for fitness/health */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: #fff !important; /* White text on green */
+}
+
+.navbar-nav .nav-link {
+  color: #fff !important;
+  transition: color 0.3s ease; /* Smooth hover effect */
+}
+
+.navbar-nav .nav-link:hover {
+  color: #d4edda !important; /* Light green on hover */
+}
+
+/* Main Content */
+main {
+  padding: 2rem 0; /* Extra spacing for mobile */
+}
+
+/* Headings */
+h1, h2 {
+  color: #28a745; /* Green headings for consistency */
+  font-weight: 600;
+}
+
+/* Cards (e.g., on Home and Trainers pages) */
+.card {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow for professionalism */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Hover animation */
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Lift effect on hover */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  height: 200px; /* Consistent image height */
+  object-fit: cover; /* Ensures images fit without distortion */
+}
+
+/* Tables (e.g., Schedule page) */
+.table {
+  background-color: #fff;
+  border-radius: 8px; /* Rounded corners for modern look */
+  overflow: hidden;
+}
+
+.table th {
+  background-color: #28a745;
+  color: #fff;
+  font-weight: bold;
+}
+
+.table td {
+  vertical-align: middle; /* Center content */
+}
+
+/* Forms (e.g., Registration and Contact pages) */
+.form-control, .form-select {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25); /* Green focus ring for accessibility */
+}
+
+.btn-primary {
+  background-color: #28a745;
+  border-color: #28a745;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #218838; /* Darker green on hover */
+}
+
+/* Footer */
+footer {
+  margin-top: auto; /* Push to bottom if needed */
+  background-color: #343a40; /* Dark footer */
+  color: #adb5bd;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) { /* Tablet and mobile */
+  .navbar-brand {
+    font-size: 1.2rem; /* Smaller brand on mobile */
+  }
+  
+  .card-img-top {
+    height: 150px; /* Shorter images on small screens */
+  }
+  
+  main {
+    padding: 1rem 0; /* Reduce padding */
+  }
+  
+  h1 {
+    font-size: 2rem; /* Smaller headings */
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Accessibility Enhancements */
+:focus {
+  outline: 2px solid #28a745; /* Visible focus for keyboard users */
+  outline-offset: 2px;
+}
+
+/* Print Styles (for ethical printing, if users print pages) */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .navbar, footer {
+    display: none; /* Hide nav/footer on print */
+  }
+}
